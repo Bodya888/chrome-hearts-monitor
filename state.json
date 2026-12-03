@@ -213,7 +213,7 @@
    "name": "+33+ Scented Candle 220g",
    "pid": "162045CRYXXX274",
    "price": "500.00",
-   "soldout": false,
+   "soldout": true,
    "url": "https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html"
   },
   "164943XXXXXX140": {
@@ -267,7 +267,7 @@
    "name": "TUMBLER",
    "pid": "174132CRYXXX015",
    "price": "2625.00",
-   "soldout": false,
+   "soldout": true,
    "url": "https://www.chromehearts.com/baccarat/tumbler/174132CRYXXX015.html"
   },
   "174310CRYXXX005": {
