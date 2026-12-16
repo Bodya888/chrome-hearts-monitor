@@ -1,7 +1,7 @@
 {
  "homepage": {
   "featured": [],
-  "hash": "0d20344f31ecdb01e113e359cb69a482ef5e48bb159361a5c167df08e64e2dde",
+  "hash": "1b670d3ef5d466848193d5f1d5b850b70a9550d47e6b418b1244ccf1c45c801a",
   "images": [],
   "links": [
    "/",
@@ -17,7 +17,6 @@
    "/magazine.html",
    "/privacy.html",
    "/scents",
-   "/silichrome",
    "/socks",
    "/terms.html"
   ],
@@ -282,6 +281,7 @@
   },
   "175364XXXXXX445": {
    "category": "Silichrome",
+   "hidden": true,
    "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dw10aa79ca/img_products/hi-res/604216257RA7XXX445_0542_1-1.png?sw=800&sh=1000",
    "name": "CH CROSS",
    "pid": "175364XXXXXX445",
@@ -291,6 +291,7 @@
   },
   "175364_216257": {
    "category": "Silichrome",
+   "hidden": true,
    "image": "/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw8bdb7915/images/noimagemedium.png",
    "name": "SILICHROME CROSS PENDANT AND BS FLEUR PENDANT",
    "pid": "175364_216257",
@@ -472,6 +473,7 @@
   },
   "202334AFWXXX030": {
    "category": "INTIMATES",
+   "hidden": true,
    "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dwaaabe6cb/img_products/hi-res/202334AFWXXX030-n2.png?sw=800&sh=1000",
    "name": "LACE UNDERWIRE BRA",
    "pid": "202334AFWXXX030",
@@ -573,6 +575,7 @@
   },
   "216257XXXXXX445": {
    "category": "Silichrome",
+   "hidden": true,
    "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dwfcae2774/img_products/hi-res/604216257RA7XXX445_0541_1-1.png?sw=800&sh=1000",
    "name": "BS FLEUR PENDANT",
    "pid": "216257XXXXXX445",
